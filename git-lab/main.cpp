@@ -11,7 +11,7 @@ int main() {
     }
 
     const long long sum = static_cast<long long>(first) + second;
-    std::cout << "Sum: " << sum << '\n';
+    std::cout << "Result: " << sum << '\n';
     std::cout << "(checked by JiangGengrui)\n";
     return 0;
 }
